@@ -3,7 +3,7 @@
 Name:		python-webdav
 Summary:	Python WebDAV library
 Version:	0.9.8
-Release:	2
+Release:	3
 License:	GPLv2
 Group:		Development/Python
 URL:		https://code.google.com/p/pywebdav/
